@@ -3,10 +3,10 @@ name: Duumori CI
 on:
   push:
     branches:
-      - test-automation
+      - main
   pull_request:
     branches:
-      - test-automation
+      - main
 
 jobs:
   selenium-tests:
