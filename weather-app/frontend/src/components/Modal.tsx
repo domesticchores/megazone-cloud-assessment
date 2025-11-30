@@ -39,7 +39,7 @@ function Modal({isOpen,toggle,data}: {isOpen: boolean, toggle: Function, data: w
 
     if (!isOpen) return <></>
     return <>
-        <div className="absolute w-screen h-screen inset-0 flex z-50 leading-8">
+        <div id="modal" className="absolute w-screen h-screen inset-0 flex z-50 leading-8">
             <div className="absolute w-screen h-screen inset-0 bg-black/50 z-10" onClick={()=>{toggle(false)}}></div>
             <div className="relative w-3/4 md:max-w-md lg:max-w-lg h-2/3 bg-modal rounding m-auto z-20 p-6 text-modal">
                 <div className="h-fit">
@@ -81,7 +81,7 @@ function Modal({isOpen,toggle,data}: {isOpen: boolean, toggle: Function, data: w
                     </div>
                     </div>
 
-                    <button className="bg-blue-400 hover:bg-blue-500 p-1 mt-2 text-white rounded-lg" type="submit">Submit</button>
+                    <button id="config_submit_button" className="bg-blue-400 hover:bg-blue-500 p-1 mt-2 text-white rounded-lg" type="submit">Submit</button>
                 </form>
             </div>
             
