@@ -10,7 +10,6 @@ async function test_current_weather(driver) {
     // ensure current weather widget exists
     const cw_widget = await driver.findElements(By.id('current_weather'));
     assert.ok(cw_widget.length > 0, 'Current weather widget not found')
-    console.log(await driver.getPageSource())
     // check location is correct
     const location = await driver.findElement(By.id('current_location')).getText()
     assert.ok(location != '', `Location should not be empty. GIVEN: ${location}`)
