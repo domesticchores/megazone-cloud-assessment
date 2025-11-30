@@ -81,7 +81,7 @@ function Modal({isOpen,toggle,data}: {isOpen: boolean, toggle: Function, data: w
                     </div>
                     </div>
 
-                    <button className="bg-blue-400 hover:bg-blue-500 p-1 mt-2 text-white rounded-lg" type="submit">Submit</button>
+                    <button id="config_submit_button" className="bg-blue-400 hover:bg-blue-500 p-1 mt-2 text-white rounded-lg" type="submit">Submit</button>
                 </form>
             </div>
             
